@@ -42,8 +42,9 @@ export default function Scene({ density, playId, paused, onStats, exportRequest,
   useEffect(() => {
     const q = new URLSearchParams(window.location.search)
     const freeze = q.has('t') ? Number(q.get('t')) : null
+    const startAt = freeze === null ? (playId === 0 ? 24 : 0) : Math.min(freeze, DURATION)
     clock.live = freeze === null
-    tl.seek(freeze === null ? 0 : Math.min(freeze, DURATION))
+    tl.seek(startAt)
     if (freeze !== null && freeze > DURATION) clock.t = freeze
     if (freeze === null) tl.play()
     return () => tl.kill()

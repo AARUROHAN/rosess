@@ -1,6 +1,6 @@
 # Rose bouquet — 3D particle edition
 
-A dome-shaped bouquet of **36 red roses** (31 that bloom and 5 tucked-in buds) grows from tiny buds into full bloom over 30 seconds. It is built from about **460,000 tiny round particles**: about 10,200 per rose (367,000 for the roses alone), plus about 91,000 for leaves, stems and thorns. There are no meshes, images or text glyphs. Portrait **1080 × 1920**.
+A dome-shaped bouquet of **36 red roses** (31 that bloom and 5 tucked-in buds) grows from tiny buds into full bloom over 30 seconds. The preview opens near the bloom so the bouquet is visible immediately; press **R** to replay the full growth from the beginning. It is built from about **460,000 tiny round particles**: about 10,200 per rose (367,000 for the roses alone), plus about 91,000 for leaves, stems and thorns. There are no meshes, images or text glyphs. Portrait **1080 × 1920**.
 
 ## Run
 **No install:** double-click `rose-bouquet-standalone.html` to open it in Chrome or Edge.
